@@ -41,6 +41,7 @@ question done on leetcode
 | [1365-how-many-numbers-are-smaller-than-the-current-number](https://github.com/rohit2647/leetcode/tree/master/1365-how-many-numbers-are-smaller-than-the-current-number) |
 | [1470-shuffle-the-array](https://github.com/rohit2647/leetcode/tree/master/1470-shuffle-the-array) |
 | [1480-running-sum-of-1d-array](https://github.com/rohit2647/leetcode/tree/master/1480-running-sum-of-1d-array) |
+| [1539-kth-missing-positive-number](https://github.com/rohit2647/leetcode/tree/master/1539-kth-missing-positive-number) |
 | [1550-three-consecutive-odds](https://github.com/rohit2647/leetcode/tree/master/1550-three-consecutive-odds) |
 | [1929-concatenation-of-array](https://github.com/rohit2647/leetcode/tree/master/1929-concatenation-of-array) |
 | [2148-count-elements-with-strictly-smaller-and-greater-elements](https://github.com/rohit2647/leetcode/tree/master/2148-count-elements-with-strictly-smaller-and-greater-elements) |
@@ -115,6 +116,7 @@ question done on leetcode
 | [0167-two-sum-ii-input-array-is-sorted](https://github.com/rohit2647/leetcode/tree/master/0167-two-sum-ii-input-array-is-sorted) |
 | [0268-missing-number](https://github.com/rohit2647/leetcode/tree/master/0268-missing-number) |
 | [0704-binary-search](https://github.com/rohit2647/leetcode/tree/master/0704-binary-search) |
+| [1539-kth-missing-positive-number](https://github.com/rohit2647/leetcode/tree/master/1539-kth-missing-positive-number) |
 ## Hash Table
 |  |
 | ------- |
